@@ -1,0 +1,26 @@
+<footer class="site-footer">
+  <div class="wrapper">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3 class="footer-heading">{{ site.name }}</h3>
+        <p class="footer-text">{{ site.description }}</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading">Connect</h3>
+        <ul class="footer-links">
+          <li><a href="mailto:{{ site.email }}" target="_blank" rel="noopener">Email</a></li>
+          <li><a href="https://www.linkedin.com/in/{{ site.linkedin_handle }}" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user={{ site.googlescholar_id }}&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.researchgate.net/profile/{{ site.researchgate_profile }}" target="_blank" rel="noopener">ResearchGate</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading">Location</h3>
+        <p class="footer-text">Lagos, Nigeria</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; {{ site.time | date: '%Y' }} {{ site.name }}. All rights reserved.</p>
+    </div>
+  </div>
+</footer>

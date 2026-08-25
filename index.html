@@ -1,0 +1,94 @@
+---
+layout: default
+title: Home
+description: Personal academic website of Quadri Opeyemi Rauf, Applied Mathematician.
+---
+
+<div class="hero">
+  <div>
+    <h1 class="hero-name">Quadri Opeyemi Rauf</h1>
+    <p class="hero-tagline">Applied Mathematician · Fluid Dynamics &amp; MHD · Machine Learning &amp; Data Analytics</p>
+    <p class="hero-summary">
+      Analytical and computational mathematician whose research spans magnetohydrodynamic
+      boundary-layer flows, mathematical biology, and applied data science, unified by a focus on
+      modelling complex systems through rigorous mathematical frameworks. I bring an active
+      publication record and hands-on quantitative industry experience to my work, with a
+      commitment to developing strong analytical thinking.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ '/assets/CV.pdf' | relative_url }}" target="_blank" rel="noopener">Download CV (PDF)</a>
+      <a class="btn" href="{{ '/publications/' | relative_url }}">View Publications</a>
+      <a class="btn" href="mailto:{{ site.email }}">Get in Touch</a>
+    </div>
+  </div>
+
+  <aside class="hero-card">
+    <h2>Contact</h2>
+    <ul class="contact-list">
+      <li><span class="label">Email</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+      <li><span class="label">Phone</span>{{ site.phone }}</li>
+      <li><span class="label">Location</span>Lagos, Nigeria</li>
+      <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/{{ site.linkedin_handle }}" target="_blank" rel="noopener">linkedin.com/in/{{ site.linkedin_handle }}</a></li>
+      <li><span class="label">Google Scholar</span><a href="https://scholar.google.com/citations?user={{ site.googlescholar_id }}&hl=en" target="_blank" rel="noopener">scholar.google.com</a></li>
+      <li><span class="label">ResearchGate</span><a href="https://www.researchgate.net/profile/{{ site.researchgate_profile }}" target="_blank" rel="noopener">researchgate.net</a></li>
+    </ul>
+  </aside>
+</div>
+
+<section class="section">
+  <h2 class="section-title">Research Interests</h2>
+  <ul class="chips">
+    <li class="chip">Magnetohydrodynamics &amp; Boundary Layer Flows</li>
+    <li class="chip">Heat &amp; Mass Transfer</li>
+    <li class="chip">Hybrid Nanofluid Modelling</li>
+    <li class="chip">Entropy Generation &amp; Optimisation</li>
+    <li class="chip">Physics-Informed Neural Networks (PINNs)</li>
+    <li class="chip">Applied Data Analysis &amp; Statistical Modelling</li>
+    <li class="chip">Mathematical Biology &amp; Epidemiology</li>
+    <li class="chip">Numerical &amp; Analytical Methods for PDEs/ODEs</li>
+  </ul>
+</section>
+
+<section class="section">
+  <h2 class="section-title">Education</h2>
+  {% for item in site.data.education %}
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">{{ item.degree }}</span>
+      <span class="entry-date">{{ item.year }}</span>
+    </div>
+    <p class="entry-detail"><span class="entry-org">{{ item.institution }}</span>, {{ item.location }}</p>
+    <p class="entry-detail">{{ item.detail }}</p>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="section">
+  <h2 class="section-title">Technical Skills</h2>
+  <div class="skills-grid">
+    {% for skill in site.data.skills %}
+    <div class="skill-card">
+      <h3>{{ skill.category }}</h3>
+      <p>{{ skill.items }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">Recent Experience</h2>
+  {% for item in site.data.experience %}
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">{{ item.role }}</span>
+      <span class="entry-date">{{ item.year }}</span>
+    </div>
+    <p class="entry-detail"><span class="entry-org">{{ item.org }}</span>, {{ item.location }}</p>
+    <ul>
+      {% for point in item.points %}
+      <li>{{ point }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</section>

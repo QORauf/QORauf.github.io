@@ -1,0 +1,30 @@
+# Site settings
+title: "Quadri Opeyemi Rauf"
+name: "Quadri Opeyemi Rauf"
+email: "qorauf@gmail.com"
+phone: "+234 706 898 4936"
+description: >-
+  Applied Mathematician · Fluid Dynamics & MHD · Machine Learning & Data Analytics.
+  Personal academic website of Quadri Opeyemi Rauf.
+baseurl: ""
+url: "https://qorauf.github.io"
+
+# Social / profile links
+github_username: QORauf
+linkedin_handle: quadri-rauf-761215139
+googlescholar_id: ak4mkFkAAAAJ
+researchgate_profile: Quadri-Rauf
+
+# Build settings
+markdown: kramdown
+permalink: pretty
+exclude:
+  - README.md
+  - Gemfile.lock
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

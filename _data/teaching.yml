@@ -1,0 +1,13 @@
+- role: "Mathematics Teacher"
+  org: "Nature Nurture Comprehensive College"
+  location: "Oyo, Nigeria"
+  year: "2019"
+  points:
+    - "Taught Mathematics and Further Mathematics at senior secondary level; designed lesson plans, assessments, and revision programmes, contributing to over 15% improvement in student examination pass rates."
+
+- role: "Mathematics Teacher"
+  org: "Pacific Academy"
+  location: "Oyo, Nigeria"
+  year: "2018"
+  points:
+    - "Taught Mathematics and Further Mathematics at senior secondary level; developed structured lesson plans and assessments aligned to WAEC/NECO examination standards, supporting consistent student preparation."

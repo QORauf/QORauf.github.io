@@ -1,0 +1,8 @@
+- category: "Mathematical"
+  items: "Analytical & numerical methods for PDEs/ODEs, MHD flows, boundary layer analysis, mathematical epidemiology & biomathematics"
+
+- category: "Computational & Data"
+  items: "Python (NumPy, Pandas, Matplotlib, SciPy), MATLAB, Mathematica, Maple, LaTeX, Excel, SPSS, SQL, Power BI, Streamlit"
+
+- category: "ML & Scientific Computing"
+  items: "Physics-Informed Neural Networks (PINNs), Scikit-learn, regression & predictive modelling, scientific machine learning"

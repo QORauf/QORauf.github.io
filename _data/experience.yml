@@ -1,0 +1,22 @@
+- role: "Risk Management Analyst"
+  org: "Overwood / UMeRA"
+  location: "Ibadan, Nigeria"
+  year: "2022 – 2024"
+  points:
+    - "Applied stochastic modelling, regression, and volatility analysis to financial datasets; developed custom Python scripts (NumPy, Pandas) to automate portfolio validation and streamline data pipeline execution."
+    - "Built automated financial risk reporting systems and Excel tracking templates, increasing portfolio auditing efficiency by 25%."
+
+- role: "Laboratory Assistant (NYSC)"
+  org: "Bayero University, Department of Computer Science"
+  location: "Kano, Nigeria"
+  year: "2018 – 2019"
+  points:
+    - "Managed the E-Learning Centre computer laboratory, maintaining 98% infrastructure uptime for data collection and active user testing."
+    - "Used Excel to maintain and evaluate centre registration and user databases; provided technical and academic support to students and staff within the university."
+
+- role: "Statistical Analyst (Intern)"
+  org: "Ministry of Land and Housing"
+  location: "Minna, Nigeria"
+  year: "2016"
+  points:
+    - "Processed and structured complex regional datasets using SPSS and Excel to identify patterns in regional housing trends, supporting the Department of Planning, Research & Statistics in evidence-based policy planning."
