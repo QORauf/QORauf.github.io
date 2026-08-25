@@ -4,11 +4,11 @@ title: Publications
 subtitle: Peer-reviewed articles, manuscripts under review, and conference presentations.
 ---
 
-<section class="section">
+<section class="section reveal">
   <h2 class="section-title">Peer-Reviewed Articles</h2>
   {% for pub in site.data.publications %}
     {% if pub.type == "published" %}
-    <div class="publication">
+    <div class="publication reveal">
       <span class="pub-tag published">Published {{ pub.year }}</span>
       <div class="publication-title">{{ pub.title }}</div>
       <p class="publication-authors">{{ pub.authors }}</p>
@@ -21,11 +21,11 @@ subtitle: Peer-reviewed articles, manuscripts under review, and conference prese
   {% endfor %}
 </section>
 
-<section class="section">
+<section class="section reveal">
   <h2 class="section-title">Manuscripts Under Review</h2>
   {% for pub in site.data.publications %}
     {% if pub.type == "review" %}
-    <div class="publication">
+    <div class="publication reveal">
       <span class="pub-tag review">Under review</span>
       <div class="publication-title">{{ pub.title }}</div>
       <p class="publication-authors">{{ pub.authors }}</p>
@@ -34,10 +34,10 @@ subtitle: Peer-reviewed articles, manuscripts under review, and conference prese
   {% endfor %}
 </section>
 
-<section class="section">
+<section class="section reveal">
   <h2 class="section-title">Conference Presentations</h2>
   {% for item in site.data.conferences %}
-  <div class="publication">
+  <div class="publication reveal">
     <span class="pub-tag conference">Conference · {{ item.year }}</span>
     <div class="publication-title">{{ item.title }}</div>
     <p class="publication-venue">{{ item.event }}</p>

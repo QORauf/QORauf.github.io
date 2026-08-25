@@ -8,7 +8,7 @@ subtitle: Education, experience, teaching, and professional service.
   <a class="btn btn-primary" href="{{ '/assets/CV.pdf' | relative_url }}" target="_blank" rel="noopener">Download Full CV (PDF)</a>
 </div>
 
-<section class="section">
+<section class="section reveal">
   <h2 class="section-title">Education</h2>
   {% for item in site.data.education %}
   <div class="entry">
@@ -17,12 +17,12 @@ subtitle: Education, experience, teaching, and professional service.
       <span class="entry-date">{{ item.year }}</span>
     </div>
     <p class="entry-detail"><span class="entry-org">{{ item.institution }}</span>, {{ item.location }}</p>
-    <p class="entry-detail">{{ item.detail }}</p>
+    {% if item.detail %}<p class="entry-detail">{{ item.detail }}</p>{% endif %}
   </div>
   {% endfor %}
 </section>
 
-<section class="section">
+<section class="section reveal">
   <h2 class="section-title">Professional Experience</h2>
   {% for item in site.data.experience %}
   <div class="entry">
@@ -40,7 +40,7 @@ subtitle: Education, experience, teaching, and professional service.
   {% endfor %}
 </section>
 
-<section class="section">
+<section class="section reveal">
   <h2 class="section-title">Teaching Experience</h2>
   {% for item in site.data.teaching %}
   <div class="entry">
@@ -58,7 +58,7 @@ subtitle: Education, experience, teaching, and professional service.
   {% endfor %}
 </section>
 
-<section class="section">
+<section class="section reveal">
   <h2 class="section-title">Academic &amp; Professional Service</h2>
   {% for item in site.data.service %}
   <div class="entry">
@@ -72,7 +72,7 @@ subtitle: Education, experience, teaching, and professional service.
   {% endfor %}
 </section>
 
-<section class="section">
+<section class="section reveal">
   <h2 class="section-title">Workshops &amp; Short Courses</h2>
   {% for item in site.data.workshops %}
   <div class="entry">
