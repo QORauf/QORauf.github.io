@@ -1,28 +1,24 @@
-- category: "Mathematical"
+- category: "Research Methods"
   items:
-    - name: "Analytical & numerical methods for PDEs/ODEs"
-      level: 95
-    - name: "MHD flows & boundary layer analysis"
-      level: 95
-    - name: "Mathematical epidemiology & biomathematics"
-      level: 90
+    - "PDEs and ODEs"
+    - "MHD and boundary-layer analysis"
+    - "Heat and mass transfer"
+    - "Mathematical epidemiology"
+    - "Biomathematical modelling"
+    - "Statistical modelling"
 
-- category: "Computational & Data"
+- category: "Scientific Computing"
   items:
-    - name: "Python (NumPy, Pandas, Matplotlib, SciPy)"
-      level: 92
-    - name: "MATLAB, Mathematica & Maple"
-      level: 85
-    - name: "Excel, SPSS, SQL & Power BI"
-      level: 88
-    - name: "Streamlit dashboards"
-      level: 85
+    - "Python: NumPy, Pandas, SciPy, Matplotlib"
+    - "MATLAB, Mathematica and Maple"
+    - "Physics-Informed Neural Networks"
+    - "Scikit-learn and predictive modelling"
+    - "LaTeX and reproducible research workflows"
 
-- category: "ML & Scientific Computing"
+- category: "Data & Applications"
   items:
-    - name: "Physics-Informed Neural Networks (PINNs)"
-      level: 88
-    - name: "Scikit-learn & predictive modelling"
-      level: 86
-    - name: "Scientific machine learning"
-      level: 87
+    - "SQL, SPSS, Excel and Power BI"
+    - "Streamlit dashboards"
+    - "Data pipeline automation"
+    - "Financial risk analysis"
+    - "Regression and volatility analysis"

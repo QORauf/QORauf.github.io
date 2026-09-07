@@ -14,7 +14,10 @@ subtitle: Peer-reviewed articles, manuscripts under review, and conference prese
       <p class="publication-authors">{{ pub.authors }}</p>
       <p class="publication-venue">{{ pub.venue }}</p>
       {% if pub.doi != "" %}
-      <p class="publication-venue"><a href="{{ pub.doi }}" target="_blank" rel="noopener">DOI / Full text →</a></p>
+      <p class="publication-actions">
+        <a href="{{ pub.doi }}" target="_blank" rel="noopener">DOI / Full text →</a>
+        {% if pub.bibtex_file %}<a href="{{ pub.bibtex_file | relative_url }}" download>BibTeX ↓</a>{% endif %}
+      </p>
       {% endif %}
     </div>
     {% endif %}

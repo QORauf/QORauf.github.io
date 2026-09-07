@@ -1,0 +1,42 @@
+---
+layout: page
+title: Research
+subtitle: Mathematical models for complex physical, biological, and data-driven systems.
+---
+
+<section class="section reveal">
+  <div class="research-intro">
+    <p>
+      My research sits at the intersection of applied mathematics, fluid mechanics, and scientific
+      computing. I develop mathematical and computational frameworks that make complex systems
+      easier to analyse, simulate, and interpret.
+    </p>
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="section-title">Research Themes</h2>
+  <div class="research-grid">
+    {% for item in site.data.research %}
+    <article class="research-card reveal">
+      <span class="research-number">0{{ forloop.index }}</span>
+      <h3>{{ item.title }}</h3>
+      <p>{{ item.summary }}</p>
+      <p class="research-methods">{{ item.methods }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section reveal">
+  <h2 class="section-title">Current Direction</h2>
+  <p>
+    Current work is focused on extending MHD and heat-transfer models with scientific machine
+    learning, while continuing to develop mathematically grounded models for biological and
+    epidemiological systems.
+  </p>
+  <p>
+    I am open to research conversations and collaborations in fluid dynamics, mathematical
+    modelling, scientific computing, and applied machine learning.
+  </p>
+</section>

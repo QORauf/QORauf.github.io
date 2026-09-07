@@ -1,0 +1,15 @@
+- title: "Magnetohydrodynamics and Boundary-Layer Flows"
+  summary: "Analytical and numerical study of MHD convection, transport phenomena, porous media, chemical reactions, and boundary-layer systems."
+  methods: "Similarity analysis · Boundary-layer theory · Numerical ODE/PDE methods"
+
+- title: "Heat, Mass Transfer and Hybrid Nanofluids"
+  summary: "Modelling coupled thermal and mass-transfer processes, entropy generation, hybrid nanofluids, radiation, and convective heating."
+  methods: "Nonlinear modelling · Entropy analysis · Optimisation"
+
+- title: "Scientific Machine Learning"
+  summary: "Using Physics-Informed Neural Networks to solve and interpret coupled nonlinear fluid-mechanics systems."
+  methods: "PINNs · Python · Scientific computing · Model validation"
+
+- title: "Mathematical Biology and Epidemiology"
+  summary: "Compartmental and reaction-diffusion models for infectious disease transmission, cancer dynamics, and model-based interventions."
+  methods: "Dynamical systems · Stability analysis · Numerical simulation"

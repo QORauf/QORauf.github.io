@@ -113,6 +113,36 @@ a:hover {
   flex-wrap: wrap;
 }
 
+.nav-toggle {
+  display: none;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg-soft);
+  color: var(--ink);
+  cursor: pointer;
+  padding: 0.45rem;
+}
+
+.nav-toggle span:not(.sr-only) {
+  display: block;
+  width: 1.25rem;
+  height: 2px;
+  margin: 3px 0;
+  background: currentColor;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .nav-link {
   font-size: 0.92rem;
   color: var(--muted);
@@ -298,6 +328,20 @@ a:hover {
   display: inline-block;
 }
 
+.section-heading-row {
+  align-items: baseline;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+.section-link {
+  color: var(--accent);
+  font-size: 0.86rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
 /* Interest chips */
 .chips {
   display: flex;
@@ -396,6 +440,60 @@ a:hover {
   margin: 0;
 }
 
+.publication-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin: 0.65rem 0 0;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.compact-publication {
+  padding: 1rem 1.25rem;
+}
+
+.project-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.project-preview {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.35rem;
+  background: var(--bg);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-preview:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
+}
+
+.project-label {
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.project-preview h3 {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  margin: 0.6rem 0 0.35rem;
+}
+
+.project-preview p {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
 .pub-tag {
   display: inline-block;
   font-size: 0.72rem;
@@ -454,6 +552,171 @@ a:hover {
   font-size: 0.9rem;
   color: var(--ink-soft);
   line-height: 1.6;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.skill-tags li {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+  line-height: 1.35;
+  padding: 0.32rem 0.62rem;
+  transition: border-color 0.18s ease, color 0.18s ease, background 0.18s ease;
+}
+
+.skill-tags li:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* ---------- Research, contact, and updates ---------- */
+.research-intro {
+  max-width: 48rem;
+  font-size: 1.12rem;
+  color: var(--ink-soft);
+}
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.research-card {
+  position: relative;
+  min-height: 14rem;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.research-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow-md);
+}
+
+.research-number {
+  color: var(--accent);
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.research-card h3 {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  line-height: 1.3;
+  margin: 1rem 0 0.6rem;
+}
+
+.research-card p {
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  margin: 0;
+}
+
+.research-card .research-methods {
+  border-top: 1px solid var(--border);
+  color: var(--accent);
+  font-size: 0.8rem;
+  margin-top: 1.2rem;
+  padding-top: 0.8rem;
+}
+
+.contact-page {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 2rem;
+  padding: 2rem;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--bg-soft), var(--bg));
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-kicker {
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  margin: 0 0 0.75rem;
+  text-transform: uppercase;
+}
+
+.contact-lead h2 {
+  font-family: var(--serif);
+  font-size: 2rem;
+  line-height: 1.2;
+  margin: 0 0 1rem;
+}
+
+.contact-lead p:not(.contact-kicker) {
+  color: var(--ink-soft);
+  max-width: 34rem;
+}
+
+.contact-details {
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+}
+
+.contact-detail {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+
+.contact-detail > span:last-child,
+.contact-profile-links {
+  color: var(--ink-soft);
+  display: block;
+  margin-top: 0.25rem;
+}
+
+.contact-profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem 1rem;
+}
+
+.update-item {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  gap: 1.5rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.update-item time {
+  color: var(--accent);
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.update-item h2 {
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  margin: 0 0 0.5rem;
+}
+
+.update-item p {
+  color: var(--ink-soft);
+  margin: 0;
 }
 
 /* ============ Footer ============ */
@@ -522,14 +785,52 @@ a:hover {
 /* Responsive nav */
 @media (max-width: 640px) {
   .site-header .wrapper {
+    flex-wrap: wrap;
+  }
+  .nav-toggle {
+    display: block;
+    margin-left: auto;
+  }
+  .site-nav {
+    display: none;
+    width: 100%;
+    align-items: stretch;
     flex-direction: column;
-    align-items: flex-start;
+    gap: 0.2rem;
+    padding-top: 0.75rem;
+  }
+  .site-nav.is-open {
+    display: flex;
+  }
+  .nav-link {
+    padding: 0.45rem 0;
+  }
+  .nav-link-cv {
+    text-align: center;
   }
   .hero-name {
     font-size: 2.1rem;
   }
   .page-title {
     font-size: 1.8rem;
+  }
+  .hero,
+  .contact-page {
+    padding: 1.25rem;
+  }
+  .research-grid,
+  .contact-page,
+  .project-preview-grid {
+    grid-template-columns: 1fr;
+  }
+  .section-heading-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  .update-item {
+    grid-template-columns: 3.5rem 1fr;
+    gap: 0.8rem;
   }
 }
 
