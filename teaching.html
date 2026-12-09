@@ -1,46 +1,26 @@
 ---
 layout: page
 title: Teaching
-subtitle: Building analytical confidence through mathematics, modelling, and computation.
 ---
 
-<section class="section reveal">
-  <p>
-    My teaching connects mathematical foundations to practical problem-solving. I have taught
-    Mathematics and Further Mathematics at senior secondary level and supported undergraduate and
-    postgraduate learners in calculus, differential equations, mathematical modelling, and research
-    methods.
-  </p>
-</section>
+<p>
+  I have taught Mathematics and Further Mathematics at senior secondary level, and have tutored and
+  mentored undergraduate and postgraduate students in calculus, differential equations,
+  mathematical modelling and research methods.
+</p>
 
-<section class="section reveal">
-  <h2 class="section-title">Teaching Experience</h2>
-  {% for item in site.data.teaching %}
-  <div class="entry">
-    <div class="entry-head">
-      <span class="entry-title">{{ item.role }}</span>
-      <span class="entry-date">{{ item.year }}</span>
-    </div>
-    <p class="entry-detail"><span class="entry-org">{{ item.org }}</span>, {{ item.location }}</p>
-    <ul>
-      {% for point in item.points %}
-      <li>{{ point }}</li>
-      {% endfor %}
-    </ul>
-  </div>
-  {% endfor %}
-</section>
+<h2>Teaching experience</h2>
+{% for item in site.data.teaching %}
+<div class="entry">
+  <p><span class="entry-title">{{ item.role }}</span>, {{ item.org }}, {{ item.location }} <span class="entry-date">({{ item.year }})</span></p>
+  <ul>{% for point in item.points %}<li>{{ point }}</li>{% endfor %}</ul>
+</div>
+{% endfor %}
 
-<section class="section reveal">
-  <h2 class="section-title">Academic Support &amp; Mentoring</h2>
-  {% for item in site.data.service %}
-  <div class="entry">
-    <div class="entry-head">
-      <span class="entry-title">{{ item.title }}</span>
-      <span class="entry-date">{{ item.year }}</span>
-    </div>
-    <p class="entry-detail"><span class="entry-org">{{ item.org }}</span></p>
-    <p class="entry-detail">{{ item.detail }}</p>
-  </div>
-  {% endfor %}
-</section>
+<h2>Tutoring and mentoring</h2>
+{% for item in site.data.service %}
+<div class="entry">
+  <p><span class="entry-title">{{ item.title }}</span>, {{ item.org }} <span class="entry-date">({{ item.year }})</span></p>
+  <p>{{ item.detail }}</p>
+</div>
+{% endfor %}

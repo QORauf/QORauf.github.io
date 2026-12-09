@@ -1,56 +1,37 @@
 ---
 layout: page
 title: Publications
-subtitle: Peer-reviewed articles, manuscripts under review, and conference presentations.
 ---
 
-<section class="section reveal">
-  <h2 class="section-title">Peer-Reviewed Articles</h2>
-  {% for pub in site.data.publications %}
-    {% if pub.type == "published" %}
-    <div class="publication reveal">
-      <span class="pub-tag published">Published {{ pub.year }}</span>
-      <div class="publication-title">{{ pub.title }}</div>
-      <p class="publication-authors">{{ pub.authors }}</p>
-      <p class="publication-venue">{{ pub.venue }}</p>
-      {% if pub.doi != "" %}
-      <p class="publication-actions">
-        <a href="{{ pub.doi }}" target="_blank" rel="noopener">DOI / Full text →</a>
-        {% if pub.bibtex_file %}<a href="{{ pub.bibtex_file | relative_url }}" download>BibTeX ↓</a>{% endif %}
-      </p>
-      {% endif %}
-    </div>
-    {% endif %}
-  {% endfor %}
-</section>
-
-<section class="section reveal">
-  <h2 class="section-title">Manuscripts Under Review</h2>
-  {% for pub in site.data.publications %}
-    {% if pub.type == "review" %}
-    <div class="publication reveal">
-      <span class="pub-tag review">Under review</span>
-      <div class="publication-title">{{ pub.title }}</div>
-      <p class="publication-authors">{{ pub.authors }}</p>
-    </div>
-    {% endif %}
-  {% endfor %}
-</section>
-
-<section class="section reveal">
-  <h2 class="section-title">Conference Presentations</h2>
-  {% for item in site.data.conferences %}
-  <div class="publication reveal">
-    <span class="pub-tag conference">Conference · {{ item.year }}</span>
-    <div class="publication-title">{{ item.title }}</div>
-    <p class="publication-venue">{{ item.event }}</p>
-  </div>
-  {% endfor %}
-</section>
-
-<p>
-  Full publication list also available on
-  <a href="https://scholar.google.com/citations?user={{ site.googlescholar_id }}&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+<p class="meta">
+  Also on
+  <a href="https://scholar.google.com/citations?user={{ site.googlescholar_id }}&amp;hl=en">Google Scholar</a>
   and
-  <a href="https://www.researchgate.net/profile/{{ site.researchgate_profile }}" target="_blank" rel="noopener">ResearchGate</a>.
+  <a href="https://www.researchgate.net/profile/{{ site.researchgate_profile }}">ResearchGate</a>.
 </p>
+
+<h2>Journal articles</h2>
+<ul class="pubs">
+  {% for pub in site.data.publications %}{% if pub.type == "published" %}
+  <li>
+    <span class="pub-title">{{ pub.title }}</span><br>
+    {{ pub.authors }} ({{ pub.year }}). <em>{{ pub.venue }}</em>.
+    {% if pub.doi != "" %}
+    <br><span class="pub-links">
+      <a href="{{ pub.doi }}">DOI</a>
+      {% if pub.bibtex_file %}<a href="{{ pub.bibtex_file | relative_url }}" download>BibTeX</a>{% endif %}
+    </span>
+    {% endif %}
+  </li>
+  {% endif %}{% endfor %}
+</ul>
+
+<h2>Conference talks</h2>
+<ul class="pubs">
+  {% for item in site.data.conferences %}
+  <li>
+    <span class="pub-title">{{ item.title }}</span><br>
+    {{ item.event }} ({{ item.year }}).
+  </li>
+  {% endfor %}
+</ul>

@@ -7,7 +7,4 @@
   <url><loc>{{ site.url }}/publications/</loc></url>
   <url><loc>{{ site.url }}/teaching/</loc></url>
   <url><loc>{{ site.url }}/cv/</loc></url>
-  <url><loc>{{ site.url }}/projects/</loc></url>
-  <url><loc>{{ site.url }}/news/</loc></url>
-  <url><loc>{{ site.url }}/contact/</loc></url>
 </urlset>

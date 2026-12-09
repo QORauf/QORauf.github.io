@@ -2,12 +2,17 @@
 title: "Quadri Opeyemi Rauf"
 name: "Quadri Opeyemi Rauf"
 email: "qorauf@gmail.com"
-phone: "+234 706 898 4936"
 description: >-
-  Applied Mathematician · Fluid Dynamics & MHD · Machine Learning & Data Analytics.
-  Personal academic website of Quadri Opeyemi Rauf.
+  Quadri Opeyemi Rauf is an applied mathematician working on magnetohydrodynamic
+  boundary-layer flows, heat and mass transfer, and mathematical biology.
 baseurl: ""
 url: "https://qorauf.github.io"
+
+# Optional: shown on the home page only when filled in
+affiliation: "University of Lagos, Nigeria"
+advisor: ""            # e.g. "Prof. A. Name"
+orcid: "0000-0002-4275-4914"
+photo: ""              # e.g. "/assets/img/photo.jpg"
 
 # Social / profile links
 github_username: QORauf

@@ -1,133 +1,56 @@
 ---
 layout: default
 title: Home
-description: Personal academic website of Quadri Opeyemi Rauf, Applied Mathematician.
+description: Quadri Opeyemi Rauf is an applied mathematician working on magnetohydrodynamic boundary-layer flows, heat and mass transfer, and mathematical biology.
 ---
 
-<div class="hero reveal">
-  <div>
-    <h1 class="hero-name">Quadri Opeyemi Rauf</h1>
-    <p class="hero-tagline">Applied Mathematician · Fluid Dynamics &amp; MHD · Machine Learning &amp; Data Analytics</p>
-    <p class="hero-summary">
-      Analytical and computational mathematician whose research spans magnetohydrodynamic
-      boundary-layer flows, mathematical biology, and applied data science, unified by a focus on
-      modelling complex systems through rigorous mathematical frameworks. I bring an active
-      publication record and hands-on quantitative industry experience to my work, with a
-      commitment to developing strong analytical thinking.
+<div class="intro">
+  {% if site.photo != "" %}<img src="{{ site.photo | relative_url }}" alt="Portrait of {{ site.name }}">{% else %}<div class="photo-placeholder" aria-hidden="true"></div>{% endif %}
+  <div class="intro-text">
+    <h1>{{ site.name }}</h1>
+    {% if site.affiliation != "" %}<p class="meta">{{ site.affiliation }}{% if site.advisor != "" %} &middot; Advisor: {{ site.advisor }}{% endif %}</p>{% endif %}
+    <p>
+      I am an applied mathematician. My research is on the mathematical modelling of
+      magnetohydrodynamic (MHD) boundary-layer flows, heat and mass transfer, and
+      infectious-disease dynamics, using similarity methods, numerical solution of ODEs and PDEs,
+      and, more recently, physics-informed neural networks. I hold an M.Sc. in Applied Mathematics
+      from the University of Lagos.
     </p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="{{ '/assets/CV.pdf' | relative_url }}" target="_blank" rel="noopener">Download CV (PDF)</a>
-      <a class="btn" href="{{ '/publications/' | relative_url }}">View Publications</a>
-      <a class="btn" href="mailto:{{ site.email }}">Get in Touch</a>
-    </div>
-  </div>
-
-  <aside class="hero-card">
-    <h2>Contact</h2>
-    <ul class="contact-list">
-      <li><span class="label">Email</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
-      <li><span class="label">Phone</span>{{ site.phone }}</li>
-      <li><span class="label">Location</span>Lagos, Nigeria</li>
-      <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/{{ site.linkedin_handle }}" target="_blank" rel="noopener">linkedin.com/in/{{ site.linkedin_handle }}</a></li>
-      <li><span class="label">Google Scholar</span><a href="https://scholar.google.com/citations?user={{ site.googlescholar_id }}&hl=en" target="_blank" rel="noopener">scholar.google.com</a></li>
-      <li><span class="label">ResearchGate</span><a href="https://www.researchgate.net/profile/{{ site.researchgate_profile }}" target="_blank" rel="noopener">researchgate.net</a></li>
+    <ul class="link-list">
+      <li><a href="{{ '/assets/CV.pdf' | relative_url }}">CV (PDF)</a></li>
+      <li><a href="https://scholar.google.com/citations?user={{ site.googlescholar_id }}&amp;hl=en">Google Scholar</a></li>
+      {% if site.orcid != "" %}<li><a href="https://orcid.org/{{ site.orcid }}">ORCID</a></li>{% endif %}
+      <li><a href="https://www.researchgate.net/profile/{{ site.researchgate_profile }}">ResearchGate</a></li>
+      <li><a href="https://github.com/{{ site.github_username }}">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/{{ site.linkedin_handle }}">LinkedIn</a></li>
     </ul>
-  </aside>
+    <p>Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a> &middot; Lagos, Nigeria</p>
+  </div>
 </div>
 
-<section class="section reveal">
-  <h2 class="section-title">Research Interests</h2>
-  <ul class="chips">
-    <li class="chip">Magnetohydrodynamics &amp; Boundary Layer Flows</li>
-    <li class="chip">Heat &amp; Mass Transfer</li>
-    <li class="chip">Hybrid Nanofluid Modelling</li>
-    <li class="chip">Entropy Generation &amp; Optimisation</li>
-    <li class="chip">Physics-Informed Neural Networks (PINNs)</li>
-    <li class="chip">Applied Data Analysis &amp; Statistical Modelling</li>
-    <li class="chip">Mathematical Biology &amp; Epidemiology</li>
-    <li class="chip">Numerical &amp; Analytical Methods for PDEs/ODEs</li>
-  </ul>
-</section>
+<h2>Research interests</h2>
+<ul>
+  <li>Magnetohydrodynamics and boundary-layer flows</li>
+  <li>Heat and mass transfer; hybrid nanofluids; entropy generation</li>
+  <li>Numerical and analytical methods for ODEs and PDEs</li>
+  <li>Physics-informed neural networks for fluid-mechanics problems</li>
+  <li>Mathematical biology and epidemiology</li>
+</ul>
 
-<section class="section reveal">
-  <h2 class="section-title">Education</h2>
-  {% for item in site.data.education %}
-  <div class="entry">
-    <div class="entry-head">
-      <span class="entry-title">{{ item.degree }}</span>
-      <span class="entry-date">{{ item.year }}</span>
-    </div>
-    <p class="entry-detail"><span class="entry-org">{{ item.institution }}</span>, {{ item.location }}</p>
-    {% if item.detail %}<p class="entry-detail">{{ item.detail }}</p>{% endif %}
-  </div>
-  {% endfor %}
-</section>
+<h2>News</h2>
+<ul class="dated">
+  <li><span class="when">2026</span><span>Paper on unsteady free convection around a vertical circular cylinder published in <em>Int. J. Math. Sci. Optim.: Theory Appl.</em></span></li>
+  <li><span class="when">2025</span><span>Talks given at the 42nd NMS Annual Conference (Ekpoma, Nigeria) and the 4th Sivas International Conference on Scientific &amp; Innovation Research (T&uuml;rkiye).</span></li>
+</ul>
 
-<section class="section reveal">
-  <h2 class="section-title">Technical Skills</h2>
-  <div class="skills-grid">
-    {% for skill in site.data.skills %}
-    <div class="skill-card reveal">
-      <h3>{{ skill.category }}</h3>
-      <ul class="skill-tags">
-        {% for item in skill.items %}
-        <li>{{ item }}</li>
-        {% endfor %}
-      </ul>
-    </div>
-    {% endfor %}
-  </div>
-</section>
-
-<section class="section reveal">
-  <h2 class="section-title">Recent Experience</h2>
-  {% for item in site.data.experience %}
-  <div class="entry">
-    <div class="entry-head">
-      <span class="entry-title">{{ item.role }}</span>
-      <span class="entry-date">{{ item.year }}</span>
-    </div>
-    <p class="entry-detail"><span class="entry-org">{{ item.org }}</span>, {{ item.location }}</p>
-    <ul>
-      {% for point in item.points %}
-      <li>{{ point }}</li>
-      {% endfor %}
-    </ul>
-  </div>
-  {% endfor %}
-</section>
-
-<section class="section reveal">
-  <div class="section-heading-row">
-    <h2 class="section-title">Selected Publications</h2>
-    <a class="section-link" href="{{ '/publications/' | relative_url }}">View all publications →</a>
-  </div>
-  {% assign published = site.data.publications | where: "type", "published" %}
+<h2>Selected publications</h2>
+{% assign published = site.data.publications | where: "type", "published" %}
+<ul class="pubs">
   {% for pub in published limit: 3 %}
-  <article class="publication compact-publication">
-    <span class="pub-tag published">{{ pub.year }}</span>
-    <div class="publication-title">{{ pub.title }}</div>
-    <p class="publication-authors">{{ pub.authors }}</p>
-    <p class="publication-venue">{{ pub.venue }}</p>
-  </article>
+  <li>
+    <span class="pub-title">{{ pub.title }}</span><br>
+    {{ pub.authors }} ({{ pub.year }}). <em>{{ pub.venue }}</em>.
+  </li>
   {% endfor %}
-</section>
-
-<section class="section reveal">
-  <div class="section-heading-row">
-    <h2 class="section-title">Selected Projects</h2>
-    <a class="section-link" href="{{ '/projects/' | relative_url }}">View project portfolio →</a>
-  </div>
-  <div class="project-preview-grid">
-    <article class="project-preview">
-      <span class="project-label">Data science · 2026</span>
-      <h3>GDP Dashboard</h3>
-      <p>Interactive analysis of population and GDP trends across 53 African countries.</p>
-    </article>
-    <article class="project-preview">
-      <span class="project-label">Scientific computing · Ongoing</span>
-      <h3>PINN Solvers for MHD Flows</h3>
-      <p>Physics-informed neural networks for coupled nonlinear boundary-layer systems.</p>
-    </article>
-  </div>
-</section>
+</ul>
+<p><a href="{{ '/publications/' | relative_url }}">All publications &rarr;</a></p>
